@@ -1,6 +1,3 @@
-fn main() {
-    println!("Hello, world!");
-}
 use windows::{
     core::*,
     Win32::Foundation::*,
